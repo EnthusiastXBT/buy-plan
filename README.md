@@ -45,4 +45,4 @@ $ python plan.py --money 1200
 | `python plan.py --money 1200 --parts 6 --every 14` | 6 parts, every 14 days |
 | `python plan.py --money 500 --coin ETH` | another coin |
 
-Made with Claude Code by [@alpha404ai](https://x.com/alpha404ai).
+Made with Claude Code by [@EnthusiastXBT](https://x.com/EnthusiastXBT).
